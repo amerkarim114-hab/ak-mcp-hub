@@ -1,3 +1,11 @@
+<!-- ak-author -->
+<p align="center">
+  <a href="https://eng-amer-karim.vercel.app"><img src="author.png" width="88" height="88" alt="Eng. Amer Karim"></a><br>
+  <a href="https://eng-amer-karim.vercel.app"><b>Eng. Amer Karim</b> — Senior 2027 · One Day or Day One</a>
+</p>
+
+---
+
 <p align="center">
   <a href="https://eng-amer-karim.vercel.app/"><img src="https://raw.githubusercontent.com/amerkarim114-hab/ak-mcp-hub/main/author.png" width="140" alt="Eng. Amer Karim"></a>
   <br>
