@@ -1,8 +1,0 @@
-.vscode/**
-src/**
-out/test/**
-test-fixtures/**
-tsconfig.json
-**/*.map
-.gitignore
-.github/**
